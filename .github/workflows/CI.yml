@@ -1,5 +1,5 @@
 name: CI-pipeline
-
+#add the secrets and varibles 
 on: 
   push:
 
